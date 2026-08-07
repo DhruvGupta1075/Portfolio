@@ -1,0 +1,365 @@
+/* ==========================================================================
+   HERO SECTION STYLES
+   ========================================================================== */
+
+.hero {
+    position: relative;
+    padding: 110px 0 60px;
+    overflow: hidden;
+}
+
+.hero-tags {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 34px;
+}
+
+.tag-pills {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.pill {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    padding: 6px 14px;
+    color: var(--grey);
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(4px);
+    transition: border-color 0.25s ease, color 0.25s ease, background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pill:hover {
+    border-color: var(--crimson);
+    color: var(--off);
+    background: rgba(227, 25, 55, 0.12);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px var(--crimson-glow);
+}
+
+.cast-row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    row-gap: 8px;
+    column-gap: 24px;
+    font-family: var(--mono);
+    font-weight: 600;
+    font-size: 12.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--off);
+    padding-bottom: 26px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+}
+
+.cast-row span {
+    opacity: 0.85;
+    position: relative;
+    transition: opacity 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    cursor: default;
+}
+
+.cast-row span:hover {
+    opacity: 1;
+    color: var(--crimson);
+    transform: translateY(-1px);
+}
+
+.hero-stage {
+    position: relative;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    perspective: 1000px;
+}
+
+/* Radar Sweep Animation */
+.radar {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 560px;
+    height: 560px;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.radar circle {
+    fill: none;
+    stroke: var(--line-strong);
+}
+
+.radar circle.radar-pulse-1 {
+    animation: pulseRing 4s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+.radar circle.radar-pulse-2 {
+    animation: pulseRing 4s cubic-bezier(0.215, 0.61, 0.355, 1) 2s infinite;
+}
+
+.radar-sweep-line {
+    transform-origin: 280px 280px;
+    animation: radarSweep 6s linear infinite;
+    stroke: url(#radarGradient);
+    stroke-width: 2;
+}
+
+@keyframes radarSweep {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes pulseRing {
+    0% {
+        r: 100px;
+        opacity: 0.8;
+    }
+    100% {
+        r: 270px;
+        opacity: 0;
+    }
+}
+
+.radar .fill {
+    fill: var(--crimson);
+    opacity: 0.85;
+    filter: drop-shadow(0 0 16px var(--crimson-glow));
+}
+
+.radar .crosshair {
+    stroke: var(--line-strong);
+    stroke-width: 1;
+}
+
+.name-stack {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    font-family: var(--display);
+    font-size: clamp(64px, 13vw, 168px);
+    line-height: 0.86;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+    mix-blend-mode: normal;
+    user-select: none;
+    transition: transform 0.3s ease;
+}
+
+.name-stack .line {
+    display: block;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), text-shadow 0.4s ease;
+}
+
+.name-stack .line.solid {
+    color: var(--off);
+    text-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+}
+
+.name-stack .line.outline {
+    color: transparent;
+    -webkit-text-stroke: 2px var(--off);
+    opacity: 0.9;
+}
+
+.name-stack:hover .line.solid {
+    transform: scale(1.02);
+    text-shadow: 0 0 30px var(--crimson-glow);
+}
+
+.name-stack:hover .line.outline {
+    transform: scale(1.02);
+}
+
+/* Dynamic Interactive Terminal Component */
+.terminal {
+    position: relative;
+    z-index: 3;
+    margin: 28px auto 0;
+    width: min(480px, 90vw);
+    background: rgba(12, 12, 16, 0.92);
+    border: 1px solid var(--line-strong);
+    border-radius: 12px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.7), 0 0 30px rgba(227, 25, 55, 0.08);
+    overflow: hidden;
+    backdrop-filter: blur(12px);
+    transform-style: preserve-3d;
+    transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.terminal:hover {
+    border-color: rgba(227, 25, 55, 0.4);
+    box-shadow: 0 35px 70px rgba(0, 0, 0, 0.75), 0 0 35px rgba(227, 25, 55, 0.18);
+}
+
+.terminal-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    background: var(--panel-2);
+    border-bottom: 1px solid var(--line);
+}
+
+.terminal-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.terminal-dots span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.terminal-dots span:nth-child(1) {
+    background: #ff5f56;
+}
+
+.terminal-dots span:nth-child(2) {
+    background: #ffbd2e;
+}
+
+.terminal-dots span:nth-child(3) {
+    background: #27c93f;
+}
+
+.terminal-title {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: var(--grey);
+    text-transform: uppercase;
+}
+
+.terminal-body {
+    padding: 20px 24px 24px;
+    font-family: var(--mono);
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--off);
+    min-height: 140px;
+    white-space: pre-wrap;
+}
+
+.cursor {
+    display: inline-block;
+    width: 8px;
+    height: 15px;
+    background: var(--crimson);
+    vertical-align: middle;
+    margin-left: 2px;
+    box-shadow: 0 0 8px var(--crimson-glow);
+    animation: blink 0.9s steps(1) infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+.hero-foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 56px;
+    padding-top: 30px;
+    border-top: 1px solid var(--line);
+}
+
+.synopsis {
+    max-width: 520px;
+}
+
+.synopsis .label {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--crimson);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    display: block;
+    font-weight: 600;
+}
+
+.synopsis p {
+    color: #cfcfd2;
+    font-size: 15.5px;
+    line-height: 1.6;
+}
+
+.hero-cta {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.badge {
+    width: 96px;
+    height: 96px;
+    flex-shrink: 0;
+    animation: rotateBadge 22s linear infinite;
+    transform-origin: center;
+}
+
+@keyframes rotateBadge {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.badge circle.ring {
+    fill: none;
+    stroke: var(--line-strong);
+}
+
+.badge .badge-text {
+    font-family: var(--mono);
+    font-size: 8.4px;
+    letter-spacing: 0.24em;
+    fill: var(--grey);
+    text-transform: uppercase;
+}
+
+.badge .badge-mark {
+    fill: var(--crimson);
+    font-family: var(--display);
+    font-size: 22px;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding-top: 120px;
+    }
+    .hero-foot {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .badge {
+        display: none;
+    }
+    .cast-row {
+        font-size: 11px;
+    }
+}

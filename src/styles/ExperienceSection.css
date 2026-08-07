@@ -1,0 +1,58 @@
+/* ==========================================================================
+   EXPERIENCE (CREDITS) SECTION STYLES
+   ========================================================================== */
+
+.credit-row {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 40px;
+    padding: 38px 0;
+    border-bottom: 1px solid var(--line);
+    transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.credit-row:hover {
+    border-bottom-color: var(--line-strong);
+}
+
+.credit-date {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    color: var(--grey);
+    text-transform: uppercase;
+    padding-top: 4px;
+}
+
+.credit-role {
+    font-family: var(--display);
+    font-size: 28px;
+    text-transform: uppercase;
+    line-height: 1.1;
+    margin-bottom: 12px;
+    color: var(--off);
+    letter-spacing: 0.01em;
+}
+
+.credit-role .org {
+    color: var(--crimson);
+    font-family: var(--body);
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+.credit-body p {
+    color: var(--grey);
+    font-size: 15px;
+    max-width: 680px;
+    line-height: 1.65;
+}
+
+@media (max-width: 992px) {
+    .credit-row {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+}

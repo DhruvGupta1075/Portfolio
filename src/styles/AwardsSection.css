@@ -1,0 +1,48 @@
+/* ==========================================================================
+   AWARDS & REELS SECTION STYLES
+   ========================================================================== */
+
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    margin-top: 40px;
+}
+
+.list-item {
+    padding: 22px 0;
+    border-bottom: 1px solid var(--line);
+    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease;
+}
+
+.list-item:hover {
+    transform: translateX(6px);
+    border-bottom-color: var(--line-strong);
+}
+
+.list-item .t {
+    font-family: var(--body);
+    font-weight: 700;
+    font-size: 16.5px;
+    margin-bottom: 6px;
+    color: var(--off);
+    transition: color 0.25s ease;
+}
+
+.list-item:hover .t {
+    color: var(--crimson);
+}
+
+.list-item .s {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--grey);
+    letter-spacing: 0.04em;
+}
+
+@media (max-width: 992px) {
+    .split {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}

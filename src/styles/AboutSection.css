@@ -1,0 +1,65 @@
+/* ==========================================================================
+   ABOUT SECTION STYLES
+   ========================================================================== */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.4fr;
+    gap: 60px;
+    /* margin-bottom: 50px; */
+}
+
+.about-stat {
+    border-top: 1px solid var(--line-strong);
+    padding-top: 18px;
+    margin-bottom: 26px;
+    transition: border-color 0.3s ease, transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.about-stat:hover {
+    border-color: var(--crimson);
+    transform: translateX(6px);
+}
+
+.about-stat .num {
+    font-family: var(--display);
+    font-size: 46px;
+    color: var(--crimson);
+    line-height: 1;
+    margin-bottom: 4px;
+    text-shadow: 0 0 24px rgba(227, 25, 55, 0.25);
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.about-stat:hover .num {
+    transform: scale(1.05);
+}
+
+.about-stat .cap {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--grey);
+}
+
+.about-copy p {
+    font-size: 19px;
+    color: #dedee2;
+    margin-bottom: 20px;
+    max-width: 640px;
+    line-height: 1.65;
+}
+
+.about-copy p + p {
+    color: var(--grey);
+    font-size: 16px;
+}
+
+@media (max-width: 992px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
