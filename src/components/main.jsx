@@ -1,6 +1,5 @@
 import { useEffect } from 'react';
 import '../styles/global.css';
-import heroImg from '../assets/hero.png';
 import CustomCursor from './CustomCursor';
 import Navbar from './Navbar';
 import HeroSection from './HeroSection';
@@ -139,16 +138,7 @@ export default function Component() {
 
             {/* Top Scroll Progress Bar */}
             <div className="scroll-progress-container">
-                <div className="scroll-progress-bar" id="scrollProgressBar">
-                    <div className="scroll-avatar" title="Dhruv Gupta">
-                        <img 
-                            src={heroImg} 
-                            alt="Avatar" 
-                            onError={(e) => { e.target.style.display = 'none'; }} 
-                        />
-                        <span className="scroll-avatar-fallback">DG</span>
-                    </div>
-                </div>
+                <div className="scroll-progress-bar" id="scrollProgressBar"></div>
             </div>
 
             {/* Navigation Header Component */}

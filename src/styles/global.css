@@ -116,65 +116,23 @@ ul {
     outline-offset: 3px;
 }
 
-/* Scroll Progress Bar & Avatar */
+/* Scroll Progress Bar */
 .scroll-progress-container {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
-    height: 4px;
+    height: 3px;
     background: transparent;
     z-index: 1001;
-    pointer-events: none;
 }
 
 .scroll-progress-bar {
-    position: relative;
     height: 100%;
     background: linear-gradient(90deg, var(--crimson), #ff4d6d, #ff85a1);
     width: 0%;
     box-shadow: 0 0 12px var(--crimson-glow);
     transition: width 0.1s ease-out;
-}
-
-.scroll-avatar {
-    position: absolute;
-    right: -13px;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 26px;
-    height: 26px;
-    border-radius: 50%;
-    background: var(--black);
-    border: 2px solid var(--crimson);
-    box-shadow: 0 0 10px rgba(230, 57, 70, 0.7), 0 0 18px rgba(230, 57, 70, 0.4);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-    pointer-events: auto;
-    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-}
-
-.scroll-avatar img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 50%;
-}
-
-.scroll-avatar-fallback {
-    position: absolute;
-    font-size: 10px;
-    font-weight: 700;
-    color: var(--off);
-    letter-spacing: -0.5px;
-    font-family: var(--font-mono);
-    z-index: -1;
-}
-
-.scroll-avatar:hover {
-    transform: translateY(-50%) scale(1.2);
 }
 
 /* Container Wrapper */
