@@ -18,7 +18,7 @@ export default function AboutSection() {
                 {/* <span className="eyebrow">01 / About</span> */}
             </div>
             <div className="about-grid">
-                <div className="reveal reveal-left">
+                <div className="about-stats-col reveal reveal-left">
                     {statsData.map((stat, idx) => (
                         <AboutStatCard key={idx} num={stat.num} cap={stat.cap} />
                     ))}

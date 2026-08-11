@@ -4,7 +4,7 @@
 
 .film-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
     gap: 28px;
     background: transparent;
     border: none;
@@ -171,5 +171,63 @@
 @media (max-width: 992px) {
     .film-grid {
         grid-template-columns: 1fr;
+    }
+
+    .film-card {
+        min-height: auto;
+    }
+
+    .card-description {
+        flex-grow: 0;
+    }
+
+    .card-actions {
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .film-card {
+        padding: 28px 22px;
+        border-radius: 14px;
+    }
+
+    .card-title {
+        font-size: clamp(24px, 6vw, 28px);
+    }
+
+    .card-description {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .film-stack {
+        margin-bottom: 20px;
+    }
+
+    .card-actions {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding-top: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .film-card {
+        padding: 24px 18px;
+    }
+
+    .card-top-bar {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .card-title {
+        font-size: 24px;
+    }
+
+    .film-stack span {
+        font-size: 9.5px;
+        padding: 4px 8px;
     }
 }

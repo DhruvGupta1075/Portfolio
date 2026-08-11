@@ -62,4 +62,54 @@
         grid-template-columns: 1fr;
         gap: 40px;
     }
+
+    .about-stats-col {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0 32px;
+    }
+
+    .about-stat {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-stat .num {
+        font-size: clamp(32px, 8vw, 40px);
+    }
+
+    .about-copy p {
+        font-size: 17px;
+        max-width: 100%;
+    }
+
+    .about-copy p + p {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-stats-col {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .about-stat {
+        margin-bottom: 18px;
+        padding-top: 14px;
+    }
+
+    .about-stat .num {
+        font-size: 36px;
+    }
+
+    .about-copy p {
+        font-size: 16px;
+        margin-bottom: 16px;
+    }
+
+    .about-copy p + p {
+        font-size: 14px;
+    }
 }

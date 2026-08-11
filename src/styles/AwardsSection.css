@@ -46,3 +46,28 @@
         gap: 40px;
     }
 }
+
+@media (max-width: 768px) {
+    .split {
+        gap: 32px;
+        margin-top: 28px;
+    }
+
+    .list-item {
+        padding: 18px 0;
+    }
+
+    .list-item .t {
+        font-size: 15.5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .list-item .t {
+        font-size: 15px;
+    }
+
+    .list-item .s {
+        font-size: 11px;
+    }
+}

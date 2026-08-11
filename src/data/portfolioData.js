@@ -137,11 +137,11 @@ export const achievementsData = [
 
 export const schoolingData = [
   {
-    title: "12th CBSE (Non-Medical) — 76.8%",
+    title: "12th CBSE",
     subtitle: "Guru Mission Public School, HP · 2022–2023",
   },
   {
-    title: "10th CBSE — 93.2%",
+    title: "10th CBSE",
     subtitle: "Guru Mission Public School, HP · 2020–2021",
   },
 ];
