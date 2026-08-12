@@ -114,6 +114,14 @@ export default function HeroSection({ onCardMouseMove, onCardMouseLeave }) {
 
                 <div className="hero-cta">
                     <a href="#work" className="btn primary">View Work ↗</a>
+                    <a 
+                        href="./Dhruv_Gupta_Resume.pdf" 
+                        target="_blank" 
+                        rel="noopener noreferrer" 
+                        className="btn"
+                    >
+                        Resume ↗
+                    </a>
                     <a href="#contact" className="btn">Get in Touch</a>
                 </div>
 

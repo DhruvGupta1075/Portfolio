@@ -124,6 +124,24 @@ export const experienceData = [
   },
 ];
 
+export const certificatesData = [
+  {
+    title: "Full Stack Web Development Internship Certificate",
+    subtitle: "Elevance Skills · Jul 2026",
+    link: "./ElevanceSkills_Certificate.pdf",
+  },
+  {
+    title: "Tech Abhivyakti 3.0 — Selected Group Project (Breezify)",
+    subtitle: "Chitkara University · Apr 2025",
+    link: "./TechAbhivyakti_certificate.pdf",
+  },
+  {
+    title: "SatHack'25 Hackathon Participation",
+    subtitle: "Thapar Institute · Saturnalia'25 · Nov 2025",
+    link: "./SatHack_25_certificate.pdf",
+  },
+];
+
 export const achievementsData = [
   {
     title: "SatHack'25 Hackathon",

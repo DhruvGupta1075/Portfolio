@@ -1,10 +1,18 @@
-import { achievementsData, schoolingData } from '../data/portfolioData';
+import { certificatesData, achievementsData, schoolingData } from '../data/portfolioData';
 import '../styles/AwardsSection.css';
 
-function AwardCard({ title, subtitle }) {
+function AwardCard({ title, subtitle, link }) {
     return (
         <div className="list-item">
-            <div className="t">{title}</div>
+            <div className="t">
+                {link ? (
+                    <a href={link} target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'none' }}>
+                        {title} <span style={{ fontSize: '12px', color: 'var(--crimson)' }}>↗</span>
+                    </a>
+                ) : (
+                    title
+                )}
+            </div>
             <div className="s">{subtitle}</div>
         </div>
     );
@@ -12,10 +20,9 @@ function AwardCard({ title, subtitle }) {
 
 export default function AwardsSection() {
     return (
-        <section id="awards" className="wrap reveal">
-            <div className="section-head">
-                <h2>ACADEMICS & ACHIEVEMENTS</h2>
-                {/* <span className="eyebrow">05 / Recognition</span> */}
+        <section id="certificates" className="wrap reveal">
+            <div className="section-head" id="awards">
+                <h2>CERTIFICATES & ACHIEVEMENTS</h2>
             </div>
             <div className="split">
                 <div className="reveal reveal-left">
@@ -27,10 +34,10 @@ export default function AwardsSection() {
                         color: 'var(--crimson)', 
                         marginBottom: '16px' 
                     }}>
-                        Achievements
+                        Certificates &amp; Recognition
                     </div>
-                    {achievementsData.map((item, idx) => (
-                        <AwardCard key={idx} title={item.title} subtitle={item.subtitle} />
+                    {certificatesData.map((item, idx) => (
+                        <AwardCard key={idx} title={item.title} subtitle={item.subtitle} link={item.link} />
                     ))}
                 </div>
                 <div className="reveal reveal-right">
@@ -42,7 +49,7 @@ export default function AwardsSection() {
                         color: 'var(--crimson)', 
                         marginBottom: '16px' 
                     }}>
-                        Schooling
+                        Schooling &amp; Academics
                     </div>
                     {schoolingData.map((item, idx) => (
                         <AwardCard key={idx} title={item.title} subtitle={item.subtitle} />

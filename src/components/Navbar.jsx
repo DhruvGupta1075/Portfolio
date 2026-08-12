@@ -12,7 +12,7 @@ export default function Navbar() {
                     <li><a href="#work">Work</a></li>
                     <li><a href="#skills">Skills</a></li>
                     <li><a href="#experience">Experience</a></li>
-                    <li><a href="#awards">Achievements</a></li>
+                    <li><a href="#certificates">Certificates</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
                 <div className="nav-actions">
@@ -28,9 +28,10 @@ export default function Navbar() {
                         </svg>
                     </a>
                     <a 
-                        className="btn" 
+                        className="btn nav-resume-btn" 
                         href="./Dhruv_Gupta_Resume.pdf" 
-                        style={{ padding: '10px 20px', fontSize: '11px' }}
+                        target="_blank" 
+                        rel="noopener noreferrer"
                     >
                         Resume ↗
                     </a>

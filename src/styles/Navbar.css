@@ -108,6 +108,16 @@ header {
     box-shadow: 0 0 12px var(--crimson-glow);
 }
 
+.mobile-resume-item {
+    display: none;
+}
+
+.nav-resume-btn {
+    padding: 9px 18px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
 .menu-toggle {
     display: none;
     width: 38px;
@@ -144,15 +154,32 @@ header {
 @media (max-width: 768px) {
     .nav {
         padding: 16px 20px;
-        gap: 12px;
+        gap: 10px;
     }
 
     .logo {
-        font-size: 20px;
+        font-size: 19px;
     }
 
-    .nav-actions .btn {
-        display: none;
+    .nav-actions .nav-resume-btn {
+        display: inline-flex;
+        padding: 7px 13px;
+        font-size: 11px;
+    }
+
+    .mobile-resume-item {
+        display: block;
+        padding-top: 12px;
+        margin-top: 4px;
+    }
+
+    .mobile-resume-item a.resume-btn-mobile {
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding: 12px 20px;
+        font-size: 12px;
+        border-bottom: none !important;
     }
 
     .nav-links {
@@ -185,16 +212,22 @@ header {
 
 @media (max-width: 480px) {
     .nav {
-        padding: 14px 16px;
+        padding: 14px 14px;
+        gap: 8px;
     }
 
     .logo {
-        font-size: 17px;
-        letter-spacing: 0.02em;
+        font-size: 16px;
+        letter-spacing: 0.01em;
     }
 
     .nav-actions {
-        gap: 10px;
+        gap: 8px;
+    }
+
+    .nav-actions .nav-resume-btn {
+        padding: 6px 10px;
+        font-size: 10.5px;
     }
 
     .icon-btn {
