@@ -1,18 +1,10 @@
 export const snippets = [
-//   {
-//     key: "developer",
-//     lines: [
-//       "stack: [Next.js, Node.js, MongoDB]",
-//       "building: \"Code Quest\"",
-//       "status: \"shipping\"",
-//     ],
-//   },
   {
     key: "dhruv",
     lines: [
       '  role: "Full Stack Engineer",',
       '  education: "B.E. CSE @ Chitkara Univ (9.18 CGPA)",',
-      '  stack: ["Next.js", "TypeScript", "Node.js", "MongoDB", "MySQL"]',
+      '  stack: ["Next.js", "TypeScript", "React.js", "Node.js", "MongoDB"]',
     ],
   },
   {
@@ -27,6 +19,17 @@ export const snippets = [
 
 export const productsData = [
   {
+    id: "smart-gym",
+    role: "Full-Stack Project",
+    title: "Smart Gym Analytics Platform",
+    description:
+      "A full-stack gym management platform with interactive analytics dashboards, attendance tracking via QR-code, workout plans, and nutrition management. Features secure JWT/BcryptJS authentication and 3-tier RBAC.",
+    stack: ["React.js", "Node.js", "Express.js", "MongoDB"],
+    githubUrl: "https://github.com/DhruvGupta1075/Smart-Gym.git",
+    liveUrl: "https://smartgymhub.vercel.app/",
+    featured: true,
+  },
+  {
     id: "code-quest",
     role: "Solo Project · Internship Build",
     title: "Code Quest",
@@ -35,17 +38,6 @@ export const productsData = [
     stack: ["Next.js", "TypeScript", "Node.js", "MongoDB", "Tailwind"],
     githubUrl: "https://github.com/DhruvGupta1075/Code-Quest.git",
     liveUrl: "https://codequest-online.vercel.app/",
-    featured: true,
-  },
-  {
-    id: "digi",
-    role: "Team Project · E-Commerce",
-    title: "DIGI",
-    description:
-      "An e-commerce platform for electronics, built with a team — product catalog filtering, cart and checkout, role-based access for users and admins, secure password hashing, and a multi-language catalog.",
-    stack: ["Node.js", "Express", "MongoDB", "JWT", "Multer"],
-    githubUrl: "https://github.com/DhruvGupta1075",
-    liveUrl: "",
     featured: false,
   },
   {
@@ -53,10 +45,10 @@ export const productsData = [
     role: "Team Project · Hackathon Selected",
     title: "Breezify",
     description:
-      "A weather app with real-time conditions, hourly forecasts, UV index and air quality — selected as a 3-member group project at Tech Abhivyakti 3.0, with °C/°F conversion and light/dark mode.",
-    stack: ["Node.js", "Express", "MySQL", "OpenWeatherMap"],
-    githubUrl: "https://github.com/DhruvGupta1075",
-    liveUrl: "",
+      "A high-performance weather web app synthesizing 4 external APIs for real-time global weather tracking. Features interactive 3D parallax scene, dynamic SVG sun-arc trajectory, and custom CSS animations.",
+    stack: ["HTML", "CSS", "JavaScript", "Express.js"],
+    githubUrl: "https://github.com/DhruvGupta1075/Breezify.git",
+    liveUrl: "https://breezifyweather.vercel.app/",
     featured: false,
   },
 ];
@@ -81,38 +73,53 @@ export const skillCategories = [
     id: "languages",
     label: "Languages",
     skills: [
-      { name: "Python" },
+      { name: "C++" },
       { name: "Java" },
-      { name: "C / C++" },
-      { name: "JavaScript", detail: "+ TypeScript" },
-      { name: "SQL" },
+      { name: "JavaScript" },
+      { name: "TypeScript" },
     ],
   },
   {
     id: "frameworks",
-    label: "Frameworks & Data",
+    label: "Web Development",
     skills: [
+      { name: "React.js" },
       { name: "Next.js" },
+      { name: "Node.js" },
+      { name: "Express.js" },
       { name: "Tailwind CSS" },
+    ],
+  },
+  {
+    id: "fundamentals",
+    label: "CS Fundamentals & DBs",
+    skills: [
+      { name: "Data Structures & Algorithms" },
+      { name: "Object-Oriented Programming" },
       { name: "MongoDB" },
       { name: "MySQL" },
     ],
   },
   {
     id: "tools",
-    label: "Tools",
-    skills: [{ name: "Git" }, { name: "Linux" }, { name: "VS Code" }],
+    label: "Systems & Tools",
+    skills: [
+      { name: "Git & GitHub" },
+      { name: "Linux" },
+      { name: "REST APIs" },
+      { name: "OAuth 2.0" },
+    ],
   },
 ];
 
 export const experienceData = [
   {
     id: "elevance",
-    date: "Jul 2026",
+    date: "Jul 2026 — Aug 2026",
     role: "Full Stack Web Development Intern",
     organization: "Elevance Skills",
     description:
-      'One-month internship building "Code Quest," a Q&A developer platform, end to end on Next.js, Node.js, and MongoDB — including authentication, reputation-based privileges, and payment integration.',
+      'Engineered Code Quest, a full-stack developer Q&A platform with 74 REST APIs. Implemented multi-method authentication (JWT, OAuth, OTP) and Razorpay subscription billing with PDF invoicing.',
   },
   {
     id: "chitkara",
@@ -120,7 +127,7 @@ export const experienceData = [
     role: "B.E. Computer Science Engineering",
     organization: "Chitkara University",
     description:
-      "Punjab, India. CGPA 9.18 / 10. Coursework spanning data structures and algorithms, systems, and full-stack web development.",
+      "Punjab, India. CGPA 9.18 / 10. Coursework spanning Data Structures & Algorithms, Object-Oriented Programming, DBMS, and Software Architecture.",
   },
 ];
 
@@ -155,11 +162,11 @@ export const achievementsData = [
 
 export const schoolingData = [
   {
-    title: "12th CBSE",
-    subtitle: "Guru Mission Public School, HP · 2022–2023",
+    title: "12th Grade (CBSE)",
+    subtitle: "Guru Nanak Mission Public School, HP · 2023",
   },
   {
-    title: "10th CBSE",
-    subtitle: "Guru Mission Public School, HP · 2020–2021",
+    title: "10th Grade (CBSE)",
+    subtitle: "Guru Nanak Mission Public School, HP · 2021",
   },
 ];
